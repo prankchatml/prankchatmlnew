@@ -1,0 +1,9 @@
+# MLBB Chat Prank Generator
+
+> MLBB Chat Prank Generator — Buat chat palsu seolah-olah musuh yang berbicara di Mobile Legends. Gunakan untuk seru-seruan dengan teman!
+
+## Halaman
+
+- [Beranda](https://prankchatml.my.id/): pembuat chat prank
+- [Tentang](https://prankchatml.my.id/about.html): cara pakai
+- [Ketentuan](https://prankchatml.my.id/terms.html): aturan penggunaan

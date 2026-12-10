@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://prankchatml.my.id/sitemap.xml
